@@ -1,0 +1,8 @@
+{
+  "name": "Praja Seva - Citizen Problem Reporter",
+  "description": "A comprehensive platform for citizens to report local issues with multi-media support, featuring AI-based duplicate detection and administrative dashboards for regional monitoring.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
